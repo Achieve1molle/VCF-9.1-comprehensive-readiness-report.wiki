@@ -1,10 +1,10 @@
-Welcome to the presidio-comprehensive-vcf-9-1-readiness-report wiki!
+Welcome to the Comprehensive VCF 9.1 Readiness Report wiki!
 
-# Presidio Comprehensive VCF 9.1 Readiness Report Wiki
+# Comprehensive VCF 9.1 Readiness Report Wiki
 
 ## 1. Purpose
 
-The Presidio Comprehensive VCF 9.1 Readiness Report evaluates a VMware vSphere 8 estate for VMware Cloud Foundation 9.1 and ESXi 9.1 readiness.
+The Comprehensive VCF 9.1 Readiness Report evaluates a VMware vSphere 8 estate for VMware Cloud Foundation 9.1 and ESXi 9.1 readiness.
 
 The workflow combines:
 
